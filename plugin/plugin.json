@@ -1,0 +1,12 @@
+{
+  "name": "agy-context-meter",
+  "displayName": "AGY Context & Cost",
+  "description": "Real-time context composition, step/turn evolution timeline, lazy transcript browser, API-equivalent cost accounting, and Fleet rollup for Antigravity.",
+  "version": "0.1.0",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open the Context & Cost panel for this conversation",
+    "Inspect context growth and compaction checkpoints across recent steps",
+    "Review global daily and monthly API-equivalent cost and cache hit rate"
+  ]
+}

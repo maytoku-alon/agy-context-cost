@@ -1,0 +1,14 @@
+{
+  "name": "@agy-context-meter/sidecar",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/main.js",
+  "dependencies": {
+    "@agy-context-meter/core": "workspace:*"
+  },
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test test/*.test.js"
+  }
+}
